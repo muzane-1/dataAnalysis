@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-11-29T16:50:27.248603",
+  "results": {
+    "platform_kpis": {
+      "error": "(psycopg2.errors.UndefinedTable) relation \"orders\" does not exist\nLINE 9:         FROM orders\n                     ^\n\n[SQL: \n        SELECT\n            COUNT(*) FILTER (WHERE order_status='Delivered')    AS delivered_orders,\n            COUNT(*) FILTER (WHERE order_status='Cancelled')    AS cancelled_orders,\n            ROUND(SUM(total_amount) FILTER (WHERE order_status='Delivered')::numeric,2) AS gmv,\n            ROUND(AVG(total_amount) FILTER (WHERE order_status='Delivered')::numeric,2) AS aov,\n            COUNT(DISTINCT customer_id)                         AS unique_customers,\n            COUNT(DISTINCT restaurant_id)                       AS unique_restaurants\n        FROM orders\n        WHERE order_date >= CURRENT_DATE - 30\n    ]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+    },
+    "peak_hours": {
+      "error": "(psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block\n\n[SQL: \n        SELECT day_of_week, day_name, hour_of_day,\n               order_count, demand_index,\n               ROUND(avg_order_value::numeric, 2) AS avg_order_value\n        FROM mv_hourly_demand\n        ORDER BY demand_index DESC\n        LIMIT 50\n    ]\n(Background on this error at: https://sqlalche.me/e/20/2j85)"
+    },
+    "top_restaurants": {
+      "error": "(psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block\n\n[SQL: \n        SELECT restaurant_name, cuisine_type, city_name,\n               total_orders, gross_revenue, avg_order_value,\n               avg_food_rating, revenue_rank\n        FROM mv_restaurant_performance\n        WHERE revenue_rank <= 20\n        ORDER BY revenue_rank\n    ]\n(Background on this error at: https://sqlalche.me/e/20/2j85)"
+    },
+    "rfm_segments": {
+      "error": "(psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block\n\n[SQL: \n        SELECT rfm_segment,\n               COUNT(*) AS customers,\n               ROUND(AVG(monetary)::numeric,2) AS avg_ltv,\n               ROUND(SUM(monetary)::numeric,2) AS total_revenue\n        FROM mv_customer_rfm\n        GROUP BY rfm_segment\n        ORDER BY avg_ltv DESC\n    ]\n(Background on this error at: https://sqlalche.me/e/20/2j85)"
+    },
+    "delivery_performance": {
+      "error": "(psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block\n\n[SQL: \n        SELECT zone_name, city_name, total_deliveries,\n               avg_delivery_time, on_time_rate_pct, sla_breaches\n        FROM mv_partner_performance\n        GROUP BY zone_name, city_name, total_deliveries,\n                 avg_delivery_time, on_time_rate_pct, sla_breaches\n        ORDER BY total_deliveries DESC\n        LIMIT 30\n    ]\n(Background on this error at: https://sqlalche.me/e/20/2j85)"
+    },
+    "churn_segments": {
+      "error": "(psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block\n\n[SQL: \n        SELECT rfm_segment AS churn_segment,\n               COUNT(*) AS customers,\n               ROUND(AVG(recency_days)::numeric,0) AS avg_days_inactive,\n               ROUND(AVG(monetary)::numeric,2) AS avg_ltv\n        FROM mv_customer_rfm\n        WHERE rfm_segment IN ('At Risk','Hibernating','Lost')\n        GROUP BY rfm_segment\n        ORDER BY avg_ltv DESC\n    ]\n(Background on this error at: https://sqlalche.me/e/20/2j85)"
+    }
+  }
+}

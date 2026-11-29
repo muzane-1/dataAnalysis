@@ -1,0 +1,347 @@
+ mean_mins | p25_mins | median_mins | p75_mins | p90_mins | p95_mins | p99_mins | total_deliveries | sla_breaches | sla_breach_pct | on_time_count | on_time_rate_pct 
+-----------+----------+-------------+----------+----------+----------+----------+------------------+--------------+----------------+---------------+------------------
+      34.4 |       27 |          33 |       43 |       50 |       52 |       54 |           738448 |       139760 |          18.93 |        383618 |            51.95
+(1 row)
+
+ day_name  | day_num | hour | deliveries | avg_delivery_mins | median_delivery_mins | sla_breaches | sla_breach_pct | congestion_index 
+-----------+---------+------+------------+-------------------+----------------------+--------------+----------------+------------------
+ Sunday    |       0 |    0 |        770 |              24.2 |                   24 |            0 |            0.0 |            0.819
+ Sunday    |       0 |    1 |        534 |              24.8 |                   25 |            0 |            0.0 |            0.840
+ Sunday    |       0 |    2 |        231 |              24.8 |                   24 |            0 |            0.0 |            0.840
+ Sunday    |       0 |    3 |        274 |              24.5 |                   25 |            0 |            0.0 |            0.831
+ Sunday    |       0 |    4 |        264 |              24.4 |                   25 |            0 |            0.0 |            0.828
+ Sunday    |       0 |    5 |        500 |              24.5 |                   25 |            0 |            0.0 |            0.832
+ Sunday    |       0 |    6 |       1332 |              24.5 |                   25 |            0 |            0.0 |            0.831
+ Sunday    |       0 |    7 |       2515 |              29.4 |                   29 |            0 |            0.0 |            0.998
+ Sunday    |       0 |    8 |       3822 |              29.5 |                   29 |            0 |            0.0 |            1.001
+ Sunday    |       0 |    9 |       3072 |              29.6 |                   30 |            0 |            0.0 |            1.003
+ Sunday    |       0 |   10 |       2613 |              24.6 |                   25 |            0 |            0.0 |            0.835
+ Sunday    |       0 |   11 |       3804 |              24.5 |                   25 |            0 |            0.0 |            0.829
+ Sunday    |       0 |   12 |       9017 |              39.4 |                   39 |         2662 |           29.5 |            1.335
+ Sunday    |       0 |   13 |       9800 |              39.5 |                   40 |         2991 |           30.5 |            1.340
+ Sunday    |       0 |   14 |       6352 |              39.5 |                   40 |         1904 |           30.0 |            1.339
+ Sunday    |       0 |   15 |       3905 |              24.4 |                   24 |            0 |            0.0 |            0.829
+ Sunday    |       0 |   16 |       3101 |              24.6 |                   25 |            0 |            0.0 |            0.834
+ Sunday    |       0 |   17 |       3760 |              24.4 |                   24 |            0 |            0.0 |            0.828
+ Sunday    |       0 |   18 |       5103 |              24.4 |                   24 |            0 |            0.0 |            0.828
+ Sunday    |       0 |   19 |      11479 |              39.5 |                   39 |         3414 |           29.7 |            1.339
+ Sunday    |       0 |   20 |      12840 |              39.6 |                   40 |         3891 |           30.3 |            1.343
+ Sunday    |       0 |   21 |      10259 |              39.3 |                   39 |         2955 |           28.8 |            1.332
+ Sunday    |       0 |   22 |       6467 |              39.6 |                   40 |         1914 |           29.6 |            1.341
+ Sunday    |       0 |   23 |       3087 |              24.6 |                   25 |            0 |            0.0 |            0.835
+ Monday    |       1 |    0 |        762 |              24.4 |                   25 |            0 |            0.0 |            0.827
+ Monday    |       1 |    1 |        502 |              24.7 |                   25 |            0 |            0.0 |            0.837
+ Monday    |       1 |    2 |        244 |              24.2 |                   24 |            0 |            0.0 |            0.819
+ Monday    |       1 |    3 |        252 |              25.1 |                   25 |            0 |            0.0 |            0.850
+ Monday    |       1 |    4 |        267 |              24.9 |                   25 |            0 |            0.0 |            0.843
+ Monday    |       1 |    5 |        492 |              24.8 |                   25 |            0 |            0.0 |            0.842
+ Monday    |       1 |    6 |       1252 |              24.6 |                   25 |            0 |            0.0 |            0.835
+ Monday    |       1 |    7 |       2535 |              29.5 |                   29 |            0 |            0.0 |            0.999
+ Monday    |       1 |    8 |       3900 |              29.6 |                   30 |            0 |            0.0 |            1.002
+ Monday    |       1 |    9 |       3058 |              29.3 |                   29 |            0 |            0.0 |            0.995
+ Monday    |       1 |   10 |       2565 |              24.6 |                   25 |            0 |            0.0 |            0.833
+ Monday    |       1 |   11 |       3834 |              24.6 |                   25 |            0 |            0.0 |            0.834
+ Monday    |       1 |   12 |       9031 |              39.3 |                   39 |         2615 |           29.0 |            1.333
+ Monday    |       1 |   13 |       9952 |              39.5 |                   39 |         3010 |           30.2 |            1.338
+ Monday    |       1 |   14 |       6491 |              39.5 |                   40 |         1955 |           30.1 |            1.341
+ Monday    |       1 |   15 |       3866 |              24.6 |                   25 |            0 |            0.0 |            0.835
+ Monday    |       1 |   16 |       2946 |              24.6 |                   25 |            0 |            0.0 |            0.834
+ Monday    |       1 |   17 |       3890 |              24.4 |                   24 |            0 |            0.0 |            0.827
+ Monday    |       1 |   18 |       4995 |              24.5 |                   24 |            0 |            0.0 |            0.830
+ Monday    |       1 |   19 |      11577 |              39.5 |                   39 |         3446 |           29.8 |            1.338
+ Monday    |       1 |   20 |      12823 |              39.5 |                   39 |         3822 |           29.8 |            1.340
+ Monday    |       1 |   21 |      10228 |              39.5 |                   39 |         3092 |           30.2 |            1.338
+ Monday    |       1 |   22 |       6354 |              39.7 |                   40 |         1942 |           30.6 |            1.344
+ Monday    |       1 |   23 |       3082 |              24.5 |                   24 |            0 |            0.0 |            0.829
+ Tuesday   |       2 |    0 |        755 |              24.8 |                   25 |            0 |            0.0 |            0.842
+ Tuesday   |       2 |    1 |        525 |              24.2 |                   24 |            0 |            0.0 |            0.822
+ Tuesday   |       2 |    2 |        246 |              24.4 |                   25 |            0 |            0.0 |            0.827
+ Tuesday   |       2 |    3 |        240 |              25.2 |                   26 |            0 |            0.0 |            0.854
+ Tuesday   |       2 |    4 |        249 |              24.7 |                   25 |            0 |            0.0 |            0.836
+ Tuesday   |       2 |    5 |        510 |              24.8 |                   25 |            0 |            0.0 |            0.842
+ Tuesday   |       2 |    6 |       1242 |              24.4 |                   24 |            0 |            0.0 |            0.826
+ Tuesday   |       2 |    7 |       2502 |              29.5 |                   30 |            0 |            0.0 |            1.000
+ Tuesday   |       2 |    8 |       3866 |              29.3 |                   29 |            0 |            0.0 |            0.992
+ Tuesday   |       2 |    9 |       3078 |              29.5 |                   29 |            0 |            0.0 |            0.999
+ Tuesday   |       2 |   10 |       2498 |              24.6 |                   25 |            0 |            0.0 |            0.834
+ Tuesday   |       2 |   11 |       3920 |              24.4 |                   24 |            0 |            0.0 |            0.828
+ Tuesday   |       2 |   12 |       8925 |              39.6 |                   40 |         2719 |           30.5 |            1.342
+ Tuesday   |       2 |   13 |       9829 |              39.5 |                   39 |         2963 |           30.1 |            1.339
+ Tuesday   |       2 |   14 |       6409 |              39.4 |                   39 |         1866 |           29.1 |            1.336
+ Tuesday   |       2 |   15 |       3893 |              24.5 |                   24 |            0 |            0.0 |            0.830
+ Tuesday   |       2 |   16 |       3145 |              24.4 |                   24 |            0 |            0.0 |            0.829
+ Tuesday   |       2 |   17 |       3939 |              24.5 |                   24 |            0 |            0.0 |            0.829
+ Tuesday   |       2 |   18 |       5041 |              24.4 |                   24 |            0 |            0.0 |            0.828
+ Tuesday   |       2 |   19 |      11832 |              39.5 |                   40 |         3524 |           29.8 |            1.339
+ Tuesday   |       2 |   20 |      12959 |              39.6 |                   40 |         3903 |           30.1 |            1.343
+ Tuesday   |       2 |   21 |      10228 |              39.4 |                   39 |         3034 |           29.7 |            1.336
+ Tuesday   |       2 |   22 |       6401 |              39.8 |                   40 |         1995 |           31.2 |            1.349
+ Tuesday   |       2 |   23 |       3081 |              24.5 |                   24 |            0 |            0.0 |            0.830
+ Wednesday |       3 |    0 |        765 |              24.4 |                   24 |            0 |            0.0 |            0.827
+ Wednesday |       3 |    1 |        528 |              24.7 |                   25 |            0 |            0.0 |            0.839
+ Wednesday |       3 |    2 |        274 |              25.1 |                   26 |            0 |            0.0 |            0.853
+ Wednesday |       3 |    3 |        241 |              24.7 |                   25 |            0 |            0.0 |            0.836
+ Wednesday |       3 |    4 |        242 |              23.9 |                   24 |            0 |            0.0 |            0.810
+ Wednesday |       3 |    5 |        510 |              24.2 |                   24 |            0 |            0.0 |            0.819
+ Wednesday |       3 |    6 |       1291 |              24.3 |                   24 |            0 |            0.0 |            0.823
+ Wednesday |       3 |    7 |       2616 |              29.8 |                   30 |            0 |            0.0 |            1.011
+ Wednesday |       3 |    8 |       3784 |              29.5 |                   29 |            0 |            0.0 |            0.999
+ Wednesday |       3 |    9 |       3145 |              29.6 |                   30 |            0 |            0.0 |            1.005
+ Wednesday |       3 |   10 |       2529 |              24.5 |                   24 |            0 |            0.0 |            0.829
+ Wednesday |       3 |   11 |       3850 |              24.4 |                   24 |            0 |            0.0 |            0.827
+ Wednesday |       3 |   12 |       9125 |              39.5 |                   40 |         2721 |           29.8 |            1.339
+ Wednesday |       3 |   13 |       9613 |              39.5 |                   40 |         2898 |           30.1 |            1.339
+ Wednesday |       3 |   14 |       6473 |              39.4 |                   39 |         1926 |           29.8 |            1.335
+ Wednesday |       3 |   15 |       3934 |              24.5 |                   25 |            0 |            0.0 |            0.830
+ Wednesday |       3 |   16 |       3097 |              24.5 |                   24 |            0 |            0.0 |            0.829
+ Wednesday |       3 |   17 |       3803 |              24.5 |                   25 |            0 |            0.0 |            0.831
+ Wednesday |       3 |   18 |       5118 |              24.5 |                   25 |            0 |            0.0 |            0.830
+ Wednesday |       3 |   19 |      11607 |              39.6 |                   40 |         3473 |           29.9 |            1.341
+ Wednesday |       3 |   20 |      12842 |              39.5 |                   40 |         3833 |           29.8 |            1.340
+ Wednesday |       3 |   21 |      10407 |              39.5 |                   40 |         3115 |           29.9 |            1.340
+ Wednesday |       3 |   22 |       6584 |              39.4 |                   39 |         1964 |           29.8 |            1.335
+ Wednesday |       3 |   23 |       3023 |              24.3 |                   24 |            0 |            0.0 |            0.825
+ Thursday  |       4 |    0 |        769 |              24.4 |                   24 |            0 |            0.0 |            0.826
+ Thursday  |       4 |    1 |        486 |              24.8 |                   25 |            0 |            0.0 |            0.839
+ Thursday  |       4 |    2 |        268 |              25.0 |                   25 |            0 |            0.0 |            0.847
+ Thursday  |       4 |    3 |        268 |              24.6 |                   25 |            0 |            0.0 |            0.835
+ Thursday  |       4 |    4 |        266 |              23.9 |                   23 |            0 |            0.0 |            0.810
+ Thursday  |       4 |    5 |        537 |              24.7 |                   25 |            0 |            0.0 |            0.836
+ Thursday  |       4 |    6 |       1226 |              24.5 |                   25 |            0 |            0.0 |            0.832
+ Thursday  |       4 |    7 |       2557 |              29.5 |                   29 |            0 |            0.0 |            0.999
+ Thursday  |       4 |    8 |       3922 |              29.5 |                   30 |            0 |            0.0 |            1.000
+ Thursday  |       4 |    9 |       3112 |              29.3 |                   29 |            0 |            0.0 |            0.994
+ Thursday  |       4 |   10 |       2529 |              24.5 |                   24 |            0 |            0.0 |            0.830
+ Thursday  |       4 |   11 |       3810 |              24.3 |                   24 |            0 |            0.0 |            0.823
+ Thursday  |       4 |   12 |       9166 |              39.6 |                   40 |         2825 |           30.8 |            1.342
+ Thursday  |       4 |   13 |       9769 |              39.4 |                   39 |         2870 |           29.4 |            1.336
+ Thursday  |       4 |   14 |       6442 |              39.5 |                   39 |         1965 |           30.5 |            1.340
+ Thursday  |       4 |   15 |       3905 |              24.5 |                   24 |            0 |            0.0 |            0.831
+ Thursday  |       4 |   16 |       3215 |              24.5 |                   24 |            0 |            0.0 |            0.830
+ Thursday  |       4 |   17 |       3799 |              24.4 |                   24 |            0 |            0.0 |            0.827
+ Thursday  |       4 |   18 |       5162 |              24.4 |                   24 |            0 |            0.0 |            0.828
+ Thursday  |       4 |   19 |      11507 |              39.3 |                   39 |         3397 |           29.5 |            1.334
+ Thursday  |       4 |   20 |      12887 |              39.4 |                   39 |         3825 |           29.7 |            1.337
+ Thursday  |       4 |   21 |      10320 |              39.5 |                   39 |         3075 |           29.8 |            1.338
+ Thursday  |       4 |   22 |       6469 |              39.7 |                   40 |         1967 |           30.4 |            1.345
+ Thursday  |       4 |   23 |       3106 |              24.5 |                   25 |            0 |            0.0 |            0.832
+ Friday    |       5 |    0 |        781 |              25.0 |                   25 |            0 |            0.0 |            0.847
+ Friday    |       5 |    1 |        541 |              24.3 |                   24 |            0 |            0.0 |            0.822
+ Friday    |       5 |    2 |        246 |              24.3 |                   25 |            0 |            0.0 |            0.822
+ Friday    |       5 |    3 |        263 |              24.4 |                   24 |            0 |            0.0 |            0.826
+ Friday    |       5 |    4 |        270 |              24.8 |                   25 |            0 |            0.0 |            0.840
+ Friday    |       5 |    5 |        499 |              24.7 |                   25 |            0 |            0.0 |            0.838
+ Friday    |       5 |    6 |       1310 |              24.0 |                   24 |            0 |            0.0 |            0.814
+ Friday    |       5 |    7 |       2590 |              29.4 |                   29 |            0 |            0.0 |            0.997
+ Friday    |       5 |    8 |       3915 |              29.5 |                   29 |            0 |            0.0 |            1.000
+ Friday    |       5 |    9 |       3189 |              29.5 |                   29 |            0 |            0.0 |            0.999
+ Friday    |       5 |   10 |       2647 |              24.4 |                   24 |            0 |            0.0 |            0.828
+ Friday    |       5 |   11 |       3867 |              24.3 |                   24 |            0 |            0.0 |            0.826
+ Friday    |       5 |   12 |       9014 |              39.5 |                   40 |         2750 |           30.5 |            1.341
+ Friday    |       5 |   13 |       9868 |              39.5 |                   40 |         2959 |           30.0 |            1.338
+ Friday    |       5 |   14 |       6548 |              39.5 |                   39 |         1964 |           30.0 |            1.340
+ Friday    |       5 |   15 |       3868 |              24.4 |                   24 |            0 |            0.0 |            0.827
+ Friday    |       5 |   16 |       3141 |              24.4 |                   24 |            0 |            0.0 |            0.826
+ Friday    |       5 |   17 |       3884 |              24.4 |                   24 |            0 |            0.0 |            0.828
+ Friday    |       5 |   18 |       5152 |              24.5 |                   24 |            0 |            0.0 |            0.830
+ Friday    |       5 |   19 |      11610 |              39.6 |                   40 |         3531 |           30.4 |            1.342
+ Friday    |       5 |   20 |      12847 |              39.6 |                   40 |         3886 |           30.2 |            1.341
+ Friday    |       5 |   21 |      10387 |              39.7 |                   40 |         3206 |           30.9 |            1.345
+ Friday    |       5 |   22 |       6508 |              39.4 |                   39 |         1933 |           29.7 |            1.336
+ Friday    |       5 |   23 |       3069 |              24.4 |                   24 |            0 |            0.0 |            0.828
+ Saturday  |       6 |    0 |        754 |              24.5 |                   25 |            0 |            0.0 |            0.832
+ Saturday  |       6 |    1 |        474 |              24.6 |                   24 |            0 |            0.0 |            0.835
+ Saturday  |       6 |    2 |        294 |              23.9 |                   24 |            0 |            0.0 |            0.811
+ Saturday  |       6 |    3 |        271 |              24.3 |                   24 |            0 |            0.0 |            0.823
+ Saturday  |       6 |    4 |        235 |              24.1 |                   24 |            0 |            0.0 |            0.816
+ Saturday  |       6 |    5 |        521 |              24.6 |                   25 |            0 |            0.0 |            0.835
+ Saturday  |       6 |    6 |       1298 |              24.3 |                   24 |            0 |            0.0 |            0.822
+ Saturday  |       6 |    7 |       2606 |              29.5 |                   30 |            0 |            0.0 |            1.000
+ Saturday  |       6 |    8 |       3892 |              29.5 |                   30 |            0 |            0.0 |            1.001
+ Saturday  |       6 |    9 |       3047 |              29.4 |                   29 |            0 |            0.0 |            0.996
+ Saturday  |       6 |   10 |       2620 |              24.6 |                   25 |            0 |            0.0 |            0.835
+ Saturday  |       6 |   11 |       3843 |              24.5 |                   24 |            0 |            0.0 |            0.831
+ Saturday  |       6 |   12 |       9280 |              39.4 |                   39 |         2741 |           29.5 |            1.335
+ Saturday  |       6 |   13 |       9871 |              39.4 |                   39 |         2947 |           29.9 |            1.336
+ Saturday  |       6 |   14 |       6584 |              39.6 |                   40 |         1960 |           29.8 |            1.344
+ Saturday  |       6 |   15 |       4003 |              24.3 |                   24 |            0 |            0.0 |            0.825
+ Saturday  |       6 |   16 |       3064 |              24.7 |                   25 |            0 |            0.0 |            0.837
+ Saturday  |       6 |   17 |       3933 |              24.4 |                   24 |            0 |            0.0 |            0.828
+ Saturday  |       6 |   18 |       5229 |              24.4 |                   24 |            0 |            0.0 |            0.826
+ Saturday  |       6 |   19 |      11776 |              39.5 |                   39 |         3508 |           29.8 |            1.339
+ Saturday  |       6 |   20 |      12951 |              39.4 |                   39 |         3890 |           30.0 |            1.336
+ Saturday  |       6 |   21 |      10357 |              39.5 |                   39 |         3117 |           30.1 |            1.339
+ Saturday  |       6 |   22 |       6467 |              39.4 |                   39 |         1897 |           29.3 |            1.337
+ Saturday  |       6 |   23 |       3054 |              24.3 |                   24 |            0 |            0.0 |            0.825
+(168 rows)
+
+             zone_name              | city_name | target_time | total_deliveries | active_partners | actual_avg_time | p90_time | sla_breach_pct | time_vs_target_mins |               zone_risk                | deliveries_per_partner 
+------------------------------------+-----------+-------------+------------------+-----------------+-----------------+----------+----------------+---------------------+----------------------------------------+------------------------
+ Ahmedabad Zone 5                   | Ahmedabad |          30 |             7125 |            5116 |            34.5 |       50 |           14.7 |                 4.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Jaipur Zone 6                      | Jaipur    |          32 |             7319 |            5182 |            34.7 |       50 |           14.6 |                 2.7 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Delhi Zone 6 - Dwarka              | Delhi     |          33 |             7001 |            5062 |            34.4 |       50 |           14.6 |                 1.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Mumbai Zone 4 - Juhu               | Mumbai    |          27 |             7189 |            5099 |            34.4 |       50 |           14.6 |                 7.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Chennai Zone 1                     | Chennai   |          22 |             7558 |            5270 |            34.6 |       50 |           14.6 |                12.6 | 🚨 High Risk — Increase partner supply |                    1.4
+ Hyderabad Zone 6                   | Hyderabad |          32 |             7833 |            5395 |            34.6 |       50 |           14.6 |                 2.6 | ⚠️  Medium Risk — Monitor closely       |                    1.5
+ Lucknow Zone 10                    | Lucknow   |          40 |             7657 |            5352 |            34.5 |       50 |           14.5 |                -5.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Hyderabad Zone 9                   | Hyderabad |          38 |             7857 |            5374 |            34.5 |       50 |           14.5 |                -3.5 | ⚠️  Medium Risk — Monitor closely       |                    1.5
+ Delhi Zone 2 - Lajpat Nagar        | Delhi     |          28 |             6900 |            4975 |            34.6 |       50 |           14.5 |                 6.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Pune Zone 8                        | Pune      |          36 |             6659 |            4845 |            34.6 |       50 |           14.5 |                -1.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Kolkata Zone 10                    | Kolkata   |          40 |             7795 |            5453 |            34.5 |       50 |           14.4 |                -5.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Hyderabad Zone 7                   | Hyderabad |          34 |             7824 |            5420 |            34.6 |       50 |           14.4 |                 0.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Jaipur Zone 4                      | Jaipur    |          28 |             7246 |            5127 |            34.5 |       50 |           14.4 |                 6.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Ahmedabad Zone 8                   | Ahmedabad |          36 |             7153 |            5079 |            34.4 |       50 |           14.3 |                -1.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Kolkata Zone 4                     | Kolkata   |          28 |             7742 |            5372 |            34.5 |       50 |           14.3 |                 6.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Kolkata Zone 5                     | Kolkata   |          30 |             7742 |            5347 |            34.5 |       50 |           14.3 |                 4.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Ahmedabad Zone 10                  | Ahmedabad |          40 |             7272 |            5196 |            34.4 |       50 |           14.3 |                -5.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Lucknow Zone 7                     | Lucknow   |          34 |             7499 |            5264 |            34.5 |       50 |           14.3 |                 0.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Jaipur Zone 10                     | Jaipur    |          40 |             7294 |            5223 |            34.5 |       50 |           14.3 |                -5.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Bangalore Zone 1 - Koramangala     | Bangalore |          22 |             7742 |            5427 |            34.5 |       50 |           14.3 |                12.5 | 🚨 High Risk — Increase partner supply |                    1.4
+ Bangalore Zone 4 - Whitefield      | Bangalore |          40 |             7750 |            5389 |            34.5 |       50 |           14.3 |                -5.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Jaipur Zone 8                      | Jaipur    |          36 |             7295 |            5167 |            34.5 |       50 |           14.3 |                -1.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Delhi Zone 7 - Saket               | Delhi     |          27 |             7049 |            5046 |            34.4 |       50 |           14.2 |                 7.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Chennai Zone 9                     | Chennai   |          38 |             7492 |            5278 |            34.6 |       50 |           14.2 |                -3.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Lucknow Zone 9                     | Lucknow   |          38 |             7562 |            5307 |            34.5 |       50 |           14.2 |                -3.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Lucknow Zone 6                     | Lucknow   |          32 |             7590 |            5291 |            34.5 |       50 |           14.2 |                 2.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Ahmedabad Zone 7                   | Ahmedabad |          34 |             7240 |            5134 |            34.5 |       50 |           14.1 |                 0.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Kolkata Zone 1                     | Kolkata   |          22 |             7791 |            5393 |            34.6 |       50 |           14.1 |                12.6 | 🚨 High Risk — Increase partner supply |                    1.4
+ Lucknow Zone 8                     | Lucknow   |          36 |             7558 |            5302 |            34.4 |       50 |           14.1 |                -1.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Mumbai Zone 9 - Navi Mumbai        | Mumbai    |          40 |             7132 |            5153 |            34.5 |       50 |           14.1 |                -5.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Mumbai Zone 3 - Dadar              | Mumbai    |          30 |             7315 |            5191 |            34.5 |       50 |           14.1 |                 4.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Delhi Zone 8 - Janakpuri           | Delhi     |          30 |             6991 |            5089 |            34.4 |       50 |           14.1 |                 4.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Bangalore Zone 9 - Malleshwaram    | Bangalore |          30 |             7723 |            5384 |            34.4 |       50 |           14.1 |                 4.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Hyderabad Zone 1                   | Hyderabad |          22 |             7843 |            5385 |            34.3 |       50 |           14.1 |                12.3 | 🚨 High Risk — Increase partner supply |                    1.5
+ Jaipur Zone 2                      | Jaipur    |          24 |             7345 |            5229 |            34.3 |       50 |           14.1 |                10.3 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Ahmedabad Zone 9                   | Ahmedabad |          38 |             7353 |            5202 |            34.3 |       50 |           14.1 |                -3.7 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Kolkata Zone 7                     | Kolkata   |          34 |             7955 |            5475 |            34.4 |       50 |           14.1 |                 0.4 | ⚠️  Medium Risk — Monitor closely       |                    1.5
+ Bangalore Zone 7 - Marathahalli    | Bangalore |          35 |             7693 |            5373 |            34.4 |       50 |           14.0 |                -0.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Bangalore Zone 6 - Electronic City | Bangalore |          42 |             7915 |            5496 |            34.4 |       50 |           14.0 |                -7.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Hyderabad Zone 10                  | Hyderabad |          40 |             7817 |            5439 |            34.6 |       50 |           14.0 |                -5.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Jaipur Zone 9                      | Jaipur    |          38 |             7223 |            5166 |            34.4 |       50 |           14.0 |                -3.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Chennai Zone 2                     | Chennai   |          24 |             7478 |            5272 |            34.4 |       50 |           14.0 |                10.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Mumbai Zone 5 - Worli              | Mumbai    |          22 |             7232 |            5174 |            34.3 |       50 |           14.0 |                12.3 | 🚨 High Risk — Increase partner supply |                    1.4
+ Lucknow Zone 5                     | Lucknow   |          30 |             7509 |            5230 |            34.5 |       50 |           14.0 |                 4.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Ahmedabad Zone 2                   | Ahmedabad |          24 |             7210 |            5114 |            34.4 |       50 |           14.0 |                10.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Chennai Zone 6                     | Chennai   |          32 |             7489 |            5253 |            34.5 |       50 |           14.0 |                 2.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Chennai Zone 7                     | Chennai   |          34 |             7504 |            5254 |            34.4 |       50 |           14.0 |                 0.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Chennai Zone 8                     | Chennai   |          36 |             7460 |            5306 |            34.2 |       50 |           14.0 |                -1.8 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Mumbai Zone 2 - Bandra             | Mumbai    |          25 |             7186 |            5152 |            34.2 |       50 |           14.0 |                 9.2 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Mumbai Zone 1 - Andheri            | Mumbai    |          28 |             7378 |            5229 |            34.5 |       50 |           14.0 |                 6.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Pune Zone 7                        | Pune      |          34 |             6730 |            4918 |            34.4 |       50 |           14.0 |                 0.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Pune Zone 2                        | Pune      |          24 |             6636 |            4847 |            34.4 |       50 |           14.0 |                10.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Pune Zone 3                        | Pune      |          26 |             6643 |            4817 |            34.6 |       50 |           14.0 |                 8.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Pune Zone 4                        | Pune      |          28 |             6757 |            4915 |            34.4 |       50 |           14.0 |                 6.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Pune Zone 9                        | Pune      |          38 |             6790 |            4890 |            34.4 |       50 |           14.0 |                -3.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Pune Zone 6                        | Pune      |          32 |             6710 |            4924 |            34.5 |       50 |           14.0 |                 2.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Bangalore Zone 10 - Yelahanka      | Bangalore |          38 |             7856 |            5474 |            34.4 |       50 |           14.0 |                -3.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Kolkata Zone 3                     | Kolkata   |          26 |             7739 |            5418 |            34.3 |       50 |           13.9 |                 8.3 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Delhi Zone 1 - Connaught Place     | Delhi     |          24 |             6971 |            5015 |            34.7 |       50 |           13.9 |                10.7 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Delhi Zone 3 - Hauz Khas           | Delhi     |          26 |             7280 |            5118 |            34.5 |       50 |           13.9 |                 8.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Delhi Zone 9 - Rohini              | Delhi     |          32 |             7037 |            5042 |            34.4 |       50 |           13.9 |                 2.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Bangalore Zone 2 - Indiranagar     | Bangalore |          24 |             7907 |            5506 |            34.5 |       50 |           13.9 |                10.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Kolkata Zone 2                     | Kolkata   |          24 |             7905 |            5461 |            34.3 |       50 |           13.9 |                10.3 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Kolkata Zone 9                     | Kolkata   |          38 |             7904 |            5427 |            34.3 |       50 |           13.9 |                -3.7 | ⚠️  Medium Risk — Monitor closely       |                    1.5
+ Jaipur Zone 7                      | Jaipur    |          34 |             7052 |            5053 |            34.5 |       50 |           13.9 |                 0.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Lucknow Zone 4                     | Lucknow   |          28 |             7456 |            5245 |            34.5 |       50 |           13.9 |                 6.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Ahmedabad Zone 6                   | Ahmedabad |          32 |             7177 |            5142 |            34.5 |       50 |           13.8 |                 2.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Chennai Zone 3                     | Chennai   |          26 |             7341 |            5167 |            34.3 |       50 |           13.8 |                 8.3 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Pune Zone 5                        | Pune      |          30 |             6731 |            4899 |            34.4 |       50 |           13.8 |                 4.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Bangalore Zone 3 - HSR Layout      | Bangalore |          26 |             7880 |            5464 |            34.3 |       50 |           13.8 |                 8.3 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Jaipur Zone 3                      | Jaipur    |          26 |             7145 |            5145 |            34.5 |       50 |           13.8 |                 8.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Jaipur Zone 1                      | Jaipur    |          22 |             7197 |            5112 |            34.4 |       50 |           13.8 |                12.4 | 🚨 High Risk — Increase partner supply |                    1.4
+ Pune Zone 10                       | Pune      |          40 |             6568 |            4838 |            34.3 |       50 |           13.8 |                -5.7 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Delhi Zone 4 - Noida               | Delhi     |          35 |             7069 |            5074 |            34.5 |       50 |           13.8 |                -0.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Lucknow Zone 3                     | Lucknow   |          26 |             7570 |            5262 |            34.2 |       50 |           13.8 |                 8.2 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Pune Zone 1                        | Pune      |          22 |             6682 |            4875 |            34.3 |       50 |           13.7 |                12.3 | 🚨 High Risk — Increase partner supply |                    1.4
+ Kolkata Zone 8                     | Kolkata   |          36 |             7788 |            5395 |            34.2 |       50 |           13.7 |                -1.8 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Chennai Zone 10                    | Chennai   |          40 |             7552 |            5305 |            34.4 |       50 |           13.7 |                -5.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Chennai Zone 5                     | Chennai   |          30 |             7585 |            5318 |            34.2 |       49 |           13.7 |                 4.2 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Ahmedabad Zone 3                   | Ahmedabad |          26 |             7214 |            5160 |            34.3 |       49 |           13.7 |                 8.3 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Hyderabad Zone 8                   | Hyderabad |          36 |             7839 |            5444 |            34.2 |       50 |           13.7 |                -1.8 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Hyderabad Zone 3                   | Hyderabad |          26 |             7645 |            5325 |            34.4 |       50 |           13.7 |                 8.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Hyderabad Zone 2                   | Hyderabad |          24 |             7847 |            5484 |            34.5 |       50 |           13.7 |                10.5 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Lucknow Zone 1                     | Lucknow   |          22 |             7608 |            5308 |            34.3 |       50 |           13.7 |                12.3 | 🚨 High Risk — Increase partner supply |                    1.4
+ Mumbai Zone 6 - Kurla              | Mumbai    |          32 |             7123 |            5113 |            34.4 |       50 |           13.7 |                 2.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Mumbai Zone 7 - Thane              | Mumbai    |          38 |             7291 |            5145 |            34.4 |       50 |           13.6 |                -3.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Mumbai Zone 10 - Powai             | Mumbai    |          26 |             7181 |            5099 |            34.4 |       50 |           13.6 |                 8.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Kolkata Zone 6                     | Kolkata   |          32 |             7765 |            5371 |            34.3 |       50 |           13.6 |                 2.3 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Ahmedabad Zone 1                   | Ahmedabad |          22 |             7195 |            5157 |            34.3 |       50 |           13.6 |                12.3 | 🚨 High Risk — Increase partner supply |                    1.4
+ Chennai Zone 4                     | Chennai   |          28 |             7419 |            5225 |            34.3 |       49 |           13.5 |                 6.3 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Ahmedabad Zone 4                   | Ahmedabad |          28 |             7135 |            5106 |            34.2 |       50 |           13.5 |                 6.2 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Delhi Zone 5 - Gurgaon             | Delhi     |          38 |             6884 |            4954 |            34.4 |       50 |           13.5 |                -3.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Bangalore Zone 5 - Jayanagar       | Bangalore |          28 |             7772 |            5428 |            34.2 |       49 |           13.5 |                 6.2 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Hyderabad Zone 4                   | Hyderabad |          28 |             7778 |            5460 |            34.4 |       50 |           13.5 |                 6.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Mumbai Zone 8 - Borivali           | Mumbai    |          35 |             7110 |            5078 |            34.4 |       50 |           13.5 |                -0.6 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Jaipur Zone 5                      | Jaipur    |          30 |             7166 |            5078 |            34.1 |       50 |           13.4 |                 4.1 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Lucknow Zone 2                     | Lucknow   |          24 |             7664 |            5376 |            34.4 |       50 |           13.4 |                10.4 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Delhi Zone 10 - Vasant Kunj        | Delhi     |          29 |             6890 |            4955 |            34.3 |       50 |           13.2 |                 5.3 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Bangalore Zone 8 - BTM Layout      | Bangalore |          27 |             7896 |            5478 |            34.1 |       49 |           13.2 |                 7.1 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+ Hyderabad Zone 5                   | Hyderabad |          30 |             7883 |            5441 |            34.1 |       49 |           13.1 |                 4.1 | ⚠️  Medium Risk — Monitor closely       |                    1.4
+(100 rows)
+
+      cancellation_reason      | cancellations | pct_of_cancellations | avg_order_value_lost | total_gmv_lost | avg_mins_before_cancel | most_common_cancel_hour 
+-------------------------------+---------------+----------------------+----------------------+----------------+------------------------+-------------------------
+ Restaurant too busy           |         28006 |                12.58 |              1052.53 |    29477214.25 |                        |                      20
+ Ordered by mistake            |         27970 |                12.57 |              1052.46 |    29437229.60 |                        |                      20
+ Changed mind                  |         27888 |                12.53 |              1058.40 |    29516772.25 |                        |                      20
+ Payment failed                |         27861 |                12.52 |              1053.73 |    29357976.10 |                        |                      20
+ Found better option           |         27788 |                12.48 |              1062.02 |    29511473.75 |                        |                      20
+ Restaurant closed             |         27707 |                12.45 |              1056.89 |    29283365.10 |                        |                      20
+ No delivery partner available |         27687 |                12.44 |              1053.13 |    29158023.50 |                        |                      20
+ Estimated time too long       |         27676 |                12.43 |              1051.30 |    29095682.20 |                        |                      20
+(8 rows)
+
+ partner_id |    partner_name     | vehicle_type | city_name | working_days | avg_deliveries_per_day | total_earnings | avg_daily_earnings | total_km | avg_delivery_time | high_util_days_pct 
+------------+---------------------+--------------+-----------+--------------+------------------------+----------------+--------------------+----------+-------------------+--------------------
+       1570 | Ayesha Sen          | Motorbike    | Ahmedabad |           99 |                    1.1 |        3173.28 |              32.05 |    484.1 |              33.7 |                0.0
+       1212 | Hridaan Garg        | Motorbike    | Ahmedabad |           94 |                    1.1 |        3032.22 |              32.26 |    458.4 |              35.6 |                0.0
+       9972 | Hansh Swamy         | Scooter      | Ahmedabad |           96 |                    1.0 |        2940.70 |              30.63 |    456.4 |              35.4 |                0.0
+        538 | Piya Dasgupta       | Motorbike    | Ahmedabad |           89 |                    1.1 |        2919.32 |              32.80 |    375.0 |              34.0 |                0.0
+        315 | Vivaan Badami       | Bicycle      | Kolkata   |           97 |                    1.1 |        2913.94 |              30.04 |    458.4 |              33.5 |                0.0
+       7953 | Indranil Deol       | Car          | Bangalore |           91 |                    1.1 |        2891.38 |              31.77 |    445.7 |              33.9 |                0.0
+       4318 | Rasha Kar           | Motorbike    | Kolkata   |           94 |                    1.1 |        2875.28 |              30.59 |    444.7 |              35.7 |                0.0
+       4067 | Onkar Sachdeva      | Motorbike    | Chennai   |           95 |                    1.1 |        2847.28 |              29.97 |    421.6 |              35.0 |                0.0
+        446 | Onkar Som           | Motorbike    | Hyderabad |           91 |                    1.0 |        2839.68 |              31.21 |    447.5 |              32.3 |                0.0
+        726 | Ayesha Chaudry      | Motorbike    | Bangalore |           95 |                    1.0 |        2835.70 |              29.85 |    426.3 |              36.0 |                0.0
+       8939 | Anahi Sankaran      | Bicycle      | Hyderabad |           94 |                    1.1 |        2825.84 |              30.06 |    438.2 |              36.6 |                0.0
+       9345 | Riya Gola           | Motorbike    | Delhi     |           90 |                    1.0 |        2809.56 |              31.22 |    374.7 |              35.0 |                0.0
+       8297 | Yasmin Edwin        | Scooter      | Kolkata   |           97 |                    1.0 |        2801.10 |              28.88 |    432.8 |              34.4 |                0.0
+       9754 | Pihu Bala           | Motorbike    | Hyderabad |           91 |                    1.0 |        2797.42 |              30.74 |    382.7 |              35.3 |                0.0
+       6063 | Ayesha Sahota       | Bicycle      | Pune      |           92 |                    1.1 |        2795.06 |              30.38 |    394.8 |              34.5 |                0.0
+       1375 | Biju Sani           | Motorbike    | Delhi     |           94 |                    1.0 |        2783.88 |              29.62 |    393.0 |              33.9 |                0.0
+       8891 | Prisha Brar         | Scooter      | Chennai   |           95 |                    1.1 |        2769.36 |              29.15 |    446.0 |              37.5 |                0.0
+       6681 | Yakshit Vasa        | Bicycle      | Chennai   |           96 |                    1.0 |        2768.38 |              28.84 |    422.4 |              34.0 |                0.0
+       1632 | Shalv Kara          | Motorbike    | Chennai   |           97 |                    1.0 |        2748.20 |              28.33 |    413.0 |              34.9 |                0.0
+       7451 | Anahi Majumdar      | Motorbike    | Delhi     |           94 |                    1.0 |        2733.44 |              29.08 |    397.6 |              33.0 |                0.0
+       6981 | Dhruv Trivedi       | Motorbike    | Kolkata   |           98 |                    1.0 |        2725.70 |              27.81 |    408.1 |              36.4 |                0.0
+       2631 | Anvi Sengupta       | Scooter      | Ahmedabad |           96 |                    1.1 |        2725.52 |              28.39 |    435.3 |              34.2 |                0.0
+        334 | Charvi Sangha       | Motorbike    | Delhi     |           92 |                    1.0 |        2723.38 |              29.60 |    440.1 |              31.9 |                0.0
+       3018 | Urvi Sodhi          | Motorbike    | Pune      |           94 |                    1.1 |        2715.08 |              28.88 |    426.5 |              35.9 |                0.0
+       9994 | Ritvik Dhaliwal     | Motorbike    | Kolkata   |           86 |                    1.0 |        2712.12 |              31.54 |    373.3 |              34.3 |                0.0
+       8755 | Shanaya Vora        | Motorbike    | Pune      |           92 |                    1.1 |        2705.06 |              29.40 |    411.4 |              33.5 |                0.0
+       7033 | Krish Kohli         | Scooter      | Delhi     |           82 |                    1.1 |        2699.64 |              32.92 |    408.0 |              35.4 |                0.0
+       1105 | Ritvik Dyal         | Motorbike    | Lucknow   |           87 |                    1.0 |        2697.52 |              31.01 |    376.1 |              34.7 |                0.0
+       9239 | Hansh Gaba          | Car          | Bangalore |           93 |                    1.1 |        2696.64 |              29.00 |    414.5 |              36.4 |                0.0
+       4739 | Trisha Lanka        | Motorbike    | Kolkata   |           95 |                    1.1 |        2694.72 |              28.37 |    437.0 |              36.7 |                0.0
+       9495 | Ela Butala          | Motorbike    | Mumbai    |           92 |                    1.0 |        2690.58 |              29.25 |    411.5 |              34.5 |                0.0
+       7631 | Mahika Gour         | Motorbike    | Hyderabad |           85 |                    1.0 |        2690.06 |              31.65 |    362.6 |              34.0 |                0.0
+       4382 | Yuvraj  Mann        | Motorbike    | Chennai   |           88 |                    1.0 |        2688.46 |              30.55 |    385.6 |              34.8 |                0.0
+       5827 | Renee Sharaf        | Motorbike    | Hyderabad |           83 |                    1.1 |        2687.12 |              32.37 |    398.6 |              33.7 |                0.0
+       6869 | Kanav Kuruvilla     | Scooter      | Ahmedabad |           88 |                    1.0 |        2682.24 |              30.48 |    385.6 |              33.0 |                0.0
+       4791 | Ishita Kakar        | Motorbike    | Mumbai    |           87 |                    1.0 |        2678.78 |              30.79 |    362.5 |              32.6 |                0.0
+       3440 | Ishita Saxena       | Scooter      | Kolkata   |           86 |                    1.0 |        2678.42 |              31.14 |    414.9 |              34.2 |                0.0
+       9192 | Purab Wagle         | Motorbike    | Chennai   |           87 |                    1.1 |        2677.46 |              30.78 |    390.9 |              35.0 |                0.0
+       7409 | Akarsh Agate        | Motorbike    | Hyderabad |           94 |                    1.1 |        2675.88 |              28.47 |    432.1 |              32.9 |                0.0
+       4087 | Kimaya Choudhury    | Motorbike    | Jaipur    |           92 |                    1.0 |        2673.24 |              29.06 |    392.0 |              33.5 |                0.0
+       6998 | Tushar Ramakrishnan | Motorbike    | Jaipur    |           99 |                    1.0 |        2673.20 |              27.00 |    412.6 |              32.8 |                0.0
+       7969 | Heer De             | Motorbike    | Hyderabad |           91 |                    1.0 |        2672.32 |              29.37 |    448.9 |              33.0 |                0.0
+       8218 | Siya Tailor         | Motorbike    | Ahmedabad |           90 |                    1.0 |        2672.02 |              29.69 |    436.2 |              34.0 |                0.0
+       5753 | Kiaan Garde         | Motorbike    | Delhi     |           94 |                    1.0 |        2666.96 |              28.37 |    419.6 |              32.8 |                0.0
+       3708 | Parinaaz Upadhyay   | Motorbike    | Lucknow   |           87 |                    1.1 |        2660.92 |              30.59 |    379.2 |              34.7 |                0.0
+       9356 | Neelofar Vyas       | Motorbike    | Ahmedabad |           94 |                    1.0 |        2658.32 |              28.28 |    445.8 |              34.0 |                0.0
+       5105 | Tanya Shroff        | Motorbike    | Bangalore |           88 |                    1.1 |        2655.46 |              30.18 |    399.5 |              34.6 |                0.0
+       3569 | Prerak Barad        | Motorbike    | Delhi     |           84 |                    1.1 |        2655.20 |              31.61 |    396.3 |              34.7 |                0.0
+       4634 | Kimaya Kala         | Scooter      | Jaipur    |           85 |                    1.1 |        2651.32 |              31.19 |    391.2 |              33.8 |                0.0
+       5465 | Sara Bhattacharyya  | Scooter      | Hyderabad |           91 |                    1.0 |        2650.96 |              29.13 |    434.7 |              35.1 |                0.0
+(50 rows)
+
