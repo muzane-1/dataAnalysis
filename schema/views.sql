@@ -130,7 +130,7 @@ SELECT
     RANK() OVER (
         PARTITION BY r.cuisine_type ORDER BY os.gross_revenue DESC NULLS LAST
     )                                                               AS cuisine_revenue_rank,
-    ROUND(PERCENT_RANK() OVER (ORDER BY os.gross_revenue NULLS LAST) * 100, 1)
+    ROUND((PERCENT_RANK() OVER (ORDER BY os.gross_revenue NULLS LAST))::numeric * 100, 1)
                                                                     AS revenue_percentile
 FROM restaurants r
 JOIN cities ci ON r.city_id = ci.city_id
